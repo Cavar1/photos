@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-labelledby="title description">
 <title id="title">GitHub contribution heatmap for Cavar1</title>
-<desc id="description">91 contributions during the past year. Updated at 2026-12-14 17:58 Asia/Shanghai (UTC+08:00).</desc>
+<desc id="description">93 contributions during the past year. Updated at 2026-12-14 19:15 UTC+8.</desc>
 <rect x="22" y="22" width="1016" height="276" fill="#000000"/>
 <rect x="12" y="12" width="1016" height="276" fill="#c0c0c0" stroke="#000000" stroke-width="2"/>
-<path d="M14 14h1012v3H14zM14 14v272h3V14z" fill="#ffffff"/>
-<path d="M1026 14v272h-3V14zM14 285h1012v-3H14z" fill="#606060"/>
+<path d="M12 12h1016l-3 3h-1010v270l-3 3v276z" fill="#f6f6f6"/>
+<path d="M12 288h1016v-276l-3 3v270h-1010l-3 3z" fill="#606060"/>
 <rect x="24" y="24" width="992" height="34" fill="#000080"/>
 <rect x="34" y="32" width="17" height="17" fill="#c0c0c0" stroke="#000000"/>
 <path d="M37 35h11v11H37z" fill="#00a0d4"/><path d="M38 36h9v2h-9z" fill="#ffffff"/>
-<text x="60" y="47" fill="#ffffff" font-family="Arial, sans-serif" font-size="17" font-weight="700">Cavar1 - Contributions</text>
+<text x='60' y='47' fill='#ffffff' font-family='Arial, sans-serif' font-size='17' font-weight='700'>Cavar1's contributions</text>
 <text x="138" y="86" fill="#222222" font-family="Arial, sans-serif" font-size="12">Jan</text>
 <text x="218" y="86" fill="#222222" font-family="Arial, sans-serif" font-size="12">Feb</text>
 <text x="282" y="86" fill="#222222" font-family="Arial, sans-serif" font-size="12">Mar</text>
@@ -1849,8 +1849,8 @@
 <rect x="940" y="96" width="12" height="12" fill="#000000"/>
 <rect x="938" y="94" width="12" height="12" fill="#f8f8f0" stroke="#111111" stroke-width="1"/>
 </g>
-<g aria-label="7 contributions on 2026-12-14">
-<title>7 contributions on 2026-12-14</title>
+<g aria-label="9 contributions on 2026-12-14">
+<title>9 contributions on 2026-12-14</title>
 <rect x="940" y="112" width="12" height="12" fill="#000000"/>
 <rect x="938" y="110" width="12" height="12" fill="#ff8a00" stroke="#111111" stroke-width="1"/>
 </g>
@@ -1868,5 +1868,5 @@
 <rect x="164" y="239" width="12" height="12" fill="#000000"/>
 <rect x="162" y="237" width="12" height="12" fill="#ff2e63" stroke="#111111" stroke-width="1"/>
 <text x="193" y="250" fill="#222222" font-family="Arial, sans-serif" font-size="12">Less</text>
-<text x="1002" y="250" text-anchor="end" fill="#222222" font-family="Arial, sans-serif" font-size="12">Updated at: 2026-12-14 17:58 Asia/Shanghai (UTC+08:00)</text>
+<text x="1002" y="250" text-anchor="end" fill="#222222" font-family="Arial, sans-serif" font-size="12">Updated at 2026-12-14 19:15 UTC+8</text>
 </svg>
