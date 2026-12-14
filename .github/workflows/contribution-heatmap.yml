@@ -21,7 +21,7 @@ jobs:
           python-version: "3.12"
 
       - name: Set update timestamp
-        run: echo "HEATMAP_UPDATED_AT=$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M') Asia/Shanghai (UTC+08:00)" >> "$GITHUB_ENV"
+        run: echo "HEATMAP_UPDATED_AT=$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M') UTC+8" >> "$GITHUB_ENV"
 
       - name: Generate contribution heatmap
         env:

@@ -122,12 +122,12 @@ def render_svg(calendar: dict[str, Any], username: str, updated_at: str) -> str:
         f'<desc id="description">{total} contributions during the past year. Updated at {safe_updated_at}.</desc>',
         '<rect x="22" y="22" width="1016" height="276" fill="#000000"/>',
         '<rect x="12" y="12" width="1016" height="276" fill="#c0c0c0" stroke="#000000" stroke-width="2"/>',
-        '<path d="M14 14h1012v3H14zM14 14v272h3V14z" fill="#ffffff"/>',
-        '<path d="M1026 14v272h-3V14zM14 285h1012v-3H14z" fill="#606060"/>',
+        '<path d="M12 12h1016l-3 3h-1010v270l-3 3v276z" fill="#f6f6f6"/>',
+        '<path d="M12 288h1016v-276l-3 3v270h-1010l-3 3z" fill="#606060"/>',
         '<rect x="24" y="24" width="992" height="34" fill="#000080"/>',
         '<rect x="34" y="32" width="17" height="17" fill="#c0c0c0" stroke="#000000"/>',
         '<path d="M37 35h11v11H37z" fill="#00a0d4"/><path d="M38 36h9v2h-9z" fill="#ffffff"/>',
-        f'<text x="60" y="47" fill="#ffffff" font-family="Arial, sans-serif" font-size="17" font-weight="700">{safe_username} - Contributions</text>',
+        f"<text x='60' y='47' fill='#ffffff' font-family='Arial, sans-serif' font-size='17' font-weight='700'>{safe_username}'s contributions</text>",
     ]
 
     previous_month: int | None = None
@@ -191,7 +191,7 @@ def render_svg(calendar: dict[str, Any], username: str, updated_at: str) -> str:
     pieces.extend(
         [
             '<text x="193" y="250" fill="#222222" font-family="Arial, sans-serif" font-size="12">Less</text>',
-            f'<text x="1002" y="250" text-anchor="end" fill="#222222" font-family="Arial, sans-serif" font-size="12">Updated at: {safe_updated_at}</text>',
+            f'<text x="1002" y="250" text-anchor="end" fill="#222222" font-family="Arial, sans-serif" font-size="12">Updated at {safe_updated_at}</text>',
             "</svg>",
         ]
     )
@@ -211,7 +211,7 @@ def main() -> int:
         if not updated_at:
             local_time = datetime.now(ZoneInfo("Asia/Shanghai"))
             updated_at = (
-                f"{local_time:%Y-%m-%d %H:%M} Asia/Shanghai (UTC+08:00)"
+                f"{local_time:%Y-%m-%d %H:%M} UTC+8"
             )
         svg = render_svg(calendar, username, updated_at)
     except (RuntimeError, ValueError, KeyError, TypeError) as error:
