@@ -20,6 +20,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Set update timestamp
+        run: echo "HEATMAP_UPDATED_AT=$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M') Asia/Shanghai (UTC+08:00)" >> "$GITHUB_ENV"
+
       - name: Generate contribution heatmap
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -35,5 +38,5 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update contribution heatmap"
+          git commit -m "update(contribution-heatmap): ${HEATMAP_UPDATED_AT} by action"
           git push
